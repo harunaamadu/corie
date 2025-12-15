@@ -54,8 +54,8 @@ export default function LuxuryFashionHero() {
   }, [active]);
 
   return (
-    <section className="relative min-h-screen w-full overflow-hidden">
-      <div className="layout-container grid min-h-screen grid-cols-1 items-center gap-12 md:gap-20 md:grid-cols-2 bg-neutral-950 text-neutral-100">
+    <section className="relative min-h-full w-full overflow-hidden">
+      <div className="layout-container grid min-h-full grid-cols-1 items-center gap-12 py-[4.8svh] md:gap-20 md:grid-cols-2 bg-neutral-950 text-neutral-100">
         {/* Text */}
         <div ref={textRef} className="space-y-8">
           <span className="inline-block border border-neutral-700 px-5 py-1.5 text-xs uppercase tracking-[0.3em] text-neutral-400">
