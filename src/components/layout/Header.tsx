@@ -28,7 +28,7 @@ const defaultProps: Partial<HeaderProps> = {
   logoTitle: "Corie",
   logoLink: "/",
   links: [
-    { href: "/features", label: "Features" },
+    { href: "/shop", label: "Shop" },
     { href: "/pricing", label: "Pricing" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -98,7 +98,7 @@ const Header: React.FC<HeaderProps> = ({
   return (
     <header className="layout-container container-bg py-2 md:py-4 sticky top-0 w-full z-50 overflow-y-hidden">
       <motion.div
-        className="flex items-center justify-between md:space-x-6"
+        className="flex items-center justify-between md:gap-x-6"
         initial={{ y: -50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.3 }}
